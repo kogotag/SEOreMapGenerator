@@ -64,17 +64,6 @@ namespace SEOreMapGenerator
             }
         }
 
-        static void PaintBitmapWhite(SKBitmap bitmap)
-        {
-            for (int x = 0; x < bitmap.Width; x++)
-            {
-                for (int y = 0; y < bitmap.Height; y++)
-                {
-                    bitmap.SetPixel(x, y, new SKColor(0, 0, 255, 255));
-                }
-            }
-        }
-
         static int KmToPixelsCeiling(double km, double planetDiameter, int imageWidthPx)
         {
             double equatorLength = Math.PI * planetDiameter;
@@ -140,7 +129,10 @@ namespace SEOreMapGenerator
 
             var bitmap = new SKBitmap(config.OutputImageWidthPx, config.OutputImageWidthPx);
 
-            PaintBitmapWhite(bitmap);
+            using (var canvas =  new SKCanvas(bitmap))
+            {
+                canvas.Clear(new SKColor(0, 0, 255, 255));
+            }
 
             for (int k = 0; k < config.OreMappings.Count; k++)
             {
