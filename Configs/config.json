@@ -1,0 +1,142 @@
+{
+  "planetDiameterKm": 679,
+  "outputImageWidthPx": 8192,
+  "oreMappings": [
+    {
+      "name": "Iron1",
+      "blueChannelValue": 220,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Iron2",
+      "blueChannelValue": 224,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Iron3",
+      "blueChannelValue": 228,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "IronLarge",
+      "blueChannelValue": 234,
+      "minVeinDiameterKm": 0.1,
+      "maxVeinDiameterKm": 0.2,
+      "minDistanceToNextVeinKm": 30.0,
+      "maxDistanceToNextVeinKm": 50.0
+    },
+    {
+      "name": "Nickel1",
+      "blueChannelValue": 200,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Nickel2",
+      "blueChannelValue": 204,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Nickel3",
+      "blueChannelValue": 208,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Silicon1",
+      "blueChannelValue": 180,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Silicon2",
+      "blueChannelValue": 184,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Silicon3",
+      "blueChannelValue": 188,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Cobalt",
+      "blueChannelValue": 160,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.06,
+      "minDistanceToNextVeinKm": 5.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Silver",
+      "blueChannelValue": 140,
+      "minVeinDiameterKm": 0.03,
+      "maxVeinDiameterKm": 0.06,
+      "minDistanceToNextVeinKm": 5.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "Magnesium",
+      "blueChannelValue": 120,
+      "minVeinDiameterKm": 0.05,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 5.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "MagnesiumLarge",
+      "blueChannelValue": 124,
+      "minVeinDiameterKm": 0.1,
+      "maxVeinDiameterKm": 0.2,
+      "minDistanceToNextVeinKm": 15.0,
+      "maxDistanceToNextVeinKm": 20.0
+    },
+    {
+      "name": "Gold",
+      "blueChannelValue": 100,
+      "minVeinDiameterKm": 0.1,
+      "maxVeinDiameterKm": 0.2,
+      "minDistanceToNextVeinKm": 10.0,
+      "maxDistanceToNextVeinKm": 15.0
+    },
+    {
+      "name": "Ice",
+      "blueChannelValue": 80,
+      "minVeinDiameterKm": 0.05,
+      "maxVeinDiameterKm": 0.1,
+      "minDistanceToNextVeinKm": 8.0,
+      "maxDistanceToNextVeinKm": 10.0
+    },
+    {
+      "name": "IceLarge",
+      "blueChannelValue": 84,
+      "minVeinDiameterKm": 0.1,
+      "maxVeinDiameterKm": 0.2,
+      "minDistanceToNextVeinKm": 40.0,
+      "maxDistanceToNextVeinKm": 100.0
+    }
+  ]
+}
